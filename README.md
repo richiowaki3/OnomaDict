@@ -43,6 +43,14 @@ data/
 ### 3. Seed-Compressed Version 2 (onomatopoeia_dictionary_XX_compact2.json / 語根圧縮)
 - **Features**: Decomposes words into core sound-symbolic **Seeds (語根)** and **Delta Modifiers** (consonant shifts, vowel tone shifts, morphological templates). Allows AI engines and client runtimes to reconstruct 16D vectors programmatically with maximum token efficiency.
 
+### 4. 3D Mocap Kinematic Grounded Version (onomatopoeia_dictionary_enriched.json / jp_enriched.json)
+- **Features**: Integrates high-precision 3D dancer motion capture (30fps upper-body 11 joints) and decoupled hierarchical motion-ML pipeline outputs (`mocap_kinematics`).
+- **Kinematic Grounding**:
+  - `measured_kinematics_16d`: 3D Arm-to-Arm Torsion Volume, Elbow-Spine Enclosure Area, Flexion sin, Miniature Space (VS-Mode) ratio, Fingertip Jerk Spike, Virtual Stiffness $K_{\text{est}}$, and Laban Effort 4-Axes.
+  - `residual_dynamics_delta`: Sound-symbolic modulation offsets ($\Delta \text{Weight}, \Delta \text{Time}, \Delta \text{Flow}, \Delta \text{Jerk}$).
+  - `verb_context_realization`: Contextual 3D motion topologies stratified by Base Action / Verb (STRIKE_HIT, TWIST_TORSION, REACH_EXTEND, etc.).
+- **Scale**: 7,438 entries total (JP: 2,143 expanded from 2,061 by +82 newly discovered performance words) with 167 Mocap groundings.
+
 ---
 
 ## Vector Schema (16 Axes + Accent + Metadata)
