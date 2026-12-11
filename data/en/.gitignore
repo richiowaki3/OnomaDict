@@ -1,0 +1,3 @@
+# Raw third-party downloads are never committed (license-gated, see norms/license_registry.json)
+norms/raw/
+sources/raw/

@@ -1,0 +1,24 @@
+unit,position,role,gloss_en,gloss_ja,x5,x6,x7_hz,x8,x9_re,x10,temp_code,color_hex,dA_weight,dA_time,dA_space,dA_flow,modality,source_note
+cr-,onset,absolute,"crush, crack, crumble: brittle fracture",脆性破壊・砕ける,1,1,1400,8,12000,7,,,1,2,1,1,haptic|auditory,Marchand 1969 (verify)
+sl-,onset,absolute,"slide, slip, slime, slosh: low-friction wet motion",滑る・ぬめる,8,8,300,2,900,2,,,-1,-1,-2,-2,haptic|visual,Bolinger 1950; Bergen 2004
+fl-,onset,absolute,"flicker, flutter, flap: light rapid movement",軽く速い揺れ・はためき,7,3,1800,5,6000,3,,,-2,1,-2,-1,visual|kinesthetic,Bolinger 1950; Bergen 2004
+gl-,onset,absolute,"glitter, gleam, glow: light, vision",光・視覚,9,1,2200,4,3000,2,mh,#FFD700,-2,0,-1,-2,visual,Bolinger 1950; Bergen 2004
+gr-,onset,absolute,"grasp, grip, grab, grind: seizing, friction",掴む・擦る,3,2,500,6,9000,6,,,2,1,2,3,haptic,Marchand 1969 (verify)
+spl-,onset,absolute,"splash, splatter: liquid dispersal",液体の飛散,9,9,900,6,10000,6,mc,#4682B4,1,2,-1,0,auditory|haptic,Marchand 1969 (verify)
+sp-,onset,absolute,"spark, spit, spurt: sudden small emission",小さく急な放出,4,3,2000,7,8000,5,,,-1,2,1,0,visual|auditory,Marchand 1969 (verify)
+wr-,onset,absolute,"wring, writhe, wriggle: twisting",捻る・身をよじる,6,5,400,3,4000,5,,,1,-1,-2,2,kinesthetic,Bolinger 1950 (verify)
+cl-,onset,absolute,"clatter, clang, click: hard contact sound",硬い接触音,1,1,1600,7,7000,5,,,1,2,1,1,auditory,Marchand 1969 (verify)
+th-,onset,absolute,"thud, thump, thwack: dull heavy blow",鈍い打撃,4,3,180,8,5000,6,,,2,2,1,1,auditory|haptic,project heuristic
+wh-,onset,absolute,"whoosh, whiz, whirl: rushing air",空気の奔流,7,2,1500,3,15000,3,,,-1,1,0,-2,auditory|kinesthetic,project heuristic
+-unch,coda,absolute,"crunch, munch, scrunch: compressive fracture",圧縮して砕ける,2,2,700,7,11000,7,,,1,1,1,1,auditory|haptic|gustatory,Marchand 1969 (verify)
+-ash,coda,absolute,"splash, crash, flash, mash: violent dispersal",激しい飛散・閃光,6,6,1600,6,14000,6,,,1,2,0,-1,auditory|visual,Bolinger 1950; Marchand 1969
+-osh,coda,absolute,"slosh, gosh: liquid agitated in a container",容器内で液体が揺れる,8,9,500,4,9000,4,,,0,0,-1,-1,auditory|haptic,project heuristic
+-asp,coda,absolute,"grasp, clasp, rasp: grip, rough friction",握る・擦過,3,2,1100,7,9000,5,,,1,1,2,2,haptic,project heuristic
+-ud,coda,absolute,"thud, dud: dull muffled stop",鈍く籠った停止,5,5,150,8,2000,5,,,2,1,1,1,auditory,project heuristic
+-ump,coda,absolute,"thump, bump, crump: dull heavy blow",鈍く重い衝撃,4,4,200,7,3000,6,,,2,1,0,1,auditory|haptic,Bolinger 1950 (verify)
+-ang,coda,absolute,"bang, clang, twang: resonant impact",共鳴する衝撃,1,2,900,3,5000,7,,,2,2,1,0,auditory,Marchand 1969 (verify)
+-oom,coda,absolute,"boom, zoom: low resonant expansion",低く共鳴して広がる,5,5,120,2,2500,7,,,2,0,0,-1,auditory,project heuristic
+-oosh,coda,absolute,"whoosh, swoosh: rushing air",空気の奔流,7,3,1500,2,16000,3,,,-1,1,1,-2,auditory|kinesthetic,project heuristic
+-ck,coda,absolute,"tick, tock, click, flick: sharp closure",鋭い閉鎖,1,1,1800,9,5000,4,,,0,2,1,1,auditory,project heuristic
+-er,suffix,modifier,"frequentative/iterative (flicker, glitter, clatter)",反復接尾辞,0,0,1.0,-2,0.9,0,,,-1,0,-1,-1,,Marchand 1969
+-le,suffix,modifier,"frequentative/diminutive (wobble, sparkle, crumple)",反復・指小接尾辞,0,0,0.9,-2,0.8,0,,,-1,-1,-1,0,,Marchand 1969

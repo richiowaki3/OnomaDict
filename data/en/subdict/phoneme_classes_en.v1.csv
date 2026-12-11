@@ -1,0 +1,14 @@
+class,members,role,gloss_ja,x5,x6,x7_hz,x8,x9_re,x10,dA_weight,dA_time,dA_space,dA_flow,source_note
+stop_voiceless,P T K,absolute,無声閉鎖音,1,1,1800,9,6000,5,0,2,1,1,project heuristic (fallback when no phonestheme matches)
+stop_voiced,B D G,absolute,有声閉鎖音,3,3,300,8,4000,6,2,1,1,1,project heuristic
+affricate,CH JH,absolute,破擦音,2,2,1500,7,10000,6,1,1,1,1,project heuristic
+sibilant,S Z SH ZH,absolute,歯擦音,6,5,3000,3,14000,4,-1,0,-1,-1,project heuristic
+fricative,F V TH DH HH,absolute,非歯擦摩擦音,6,3,1200,4,9000,3,-1,0,-1,-1,project heuristic
+nasal,M N NG,absolute,鼻音,6,5,220,3,800,3,1,-1,0,0,project heuristic
+liquid,L R,absolute,流音,8,6,400,2,600,2,-1,-1,-1,-2,project heuristic
+glide,W Y,absolute,半母音,7,4,300,3,1500,2,0,-1,-2,0,project heuristic
+V:front_high,IY IH,modifier,前舌高母音（小・明）,0,0,1.35,0,1.0,0,-1,0,0,0,Ohala 1994 (frequency code)
+V:front_mid,EY EH,modifier,前舌中母音,0,0,1.2,0,1.0,0,0,0,0,0,Ohala 1994
+V:ae,AE,modifier,/æ/,0,0,1.1,0,1.0,0,0,0,0,0,Ohala 1994
+V:mid,AY OY ER,modifier,中舌・二重母音,0,0,1.0,0,1.0,0,0,0,0,0,Ohala 1994
+V:back_low,AA AO AH UH UW OW AW,modifier,後舌・低母音（大・暗）,0,0,0.7,0,1.0,0,1,0,0,0,Ohala 1994

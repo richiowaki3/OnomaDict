@@ -1,0 +1,27 @@
+{
+  "_comment": "D8 gate. External norm values are ingested ONLY when license_verified=true AND compatible_with_cc_by_4=true AND the raw file exists locally. Raw files live in data/en/norms/raw/ (git-ignored).",
+  "winter2024_iconicity": {
+    "citation": "Winter, B., Lupyan, G., Perry, L. K., Dingemanse, M., & Perlman, M. (2024). Iconicity ratings for 14,000+ English words. Behavior Research Methods, 56, 1640-1655.",
+    "url": "https://osf.io/qvw6u/",
+    "license": null,
+    "license_verified": false,
+    "compatible_with_cc_by_4": null,
+    "verified_by": null,
+    "verified_on": null,
+    "raw_path": "data/en/norms/raw/winter2024_iconicity.csv",
+    "columns": {"word": "word", "score": "rating", "n": "n"},
+    "target": "iconicity"
+  },
+  "norare_lancaster_sensorimotor": {
+    "citation": "Tjuka, A., Forkel, R., & List, J.-M. (2022). NoRaRe CLDF; underlying norm: Lynott et al. (2020) Lancaster Sensorimotor Norms.",
+    "url": "https://github.com/concepticon/norare-cldf",
+    "license": null,
+    "license_verified": false,
+    "compatible_with_cc_by_4": null,
+    "verified_by": null,
+    "verified_on": null,
+    "raw_path": "data/en/norms/raw/norare_lancaster.csv",
+    "columns": {"word": "word", "auditory": "Auditory.mean", "gustatory": "Gustatory.mean", "haptic": "Haptic.mean", "interoceptive": "Interoceptive.mean", "olfactory": "Olfactory.mean", "visual": "Visual.mean"},
+    "target": "sensory_norms"
+  }
+}

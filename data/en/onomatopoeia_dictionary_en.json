@@ -1,0 +1,5201 @@
+[
+  {
+    "word": "crunch",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "crunch",
+    "meaning_en": "to crush with a noisy grinding sound",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Closed Monosyllable (stop/affricate coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "krʌntʃ",
+    "effort": {
+      "weight": 7,
+      "time": 7,
+      "space": 7,
+      "flow": 6
+    },
+    "acoustic": {
+      "hardness": 2,
+      "moisture": 2,
+      "freq_hz": 693.0,
+      "freq_norm": 4.9,
+      "decay": 8
+    },
+    "extended": {
+      "reynolds": 11489.1,
+      "reynolds_norm": 8.06,
+      "boyle": 7,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 2,
+      "contour": 5,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units cr-+-unch+V:back_low; Effort from VerbNet[emit_sound|contact|exert_force], ImageSchema[FORCE|CONTACT], PIE[imitative/none]; D from EN rhythm IMPULSE_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "IMPULSE_MONO(単音節・閉鎖衝撃)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "PHONESTHEMIC_WORD",
+      "entry_tags": [
+        "manner_verb",
+        "sound_emission"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound",
+        "contact",
+        "exert_force"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "FORCE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": "cr-",
+      "phonestheme_coda": "-unch",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory",
+        "haptic",
+        "gustatory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "crunch",
+            "arpabet": "K R AH1 N CH",
+            "stress": "1",
+            "onset": [
+              "K",
+              "R"
+            ],
+            "nucleus": "AH",
+            "vowel_length": "short",
+            "coda": [
+              "N",
+              "CH"
+            ],
+            "coda_class": "affricate",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "IMPULSE_MONO",
+        "rhythm_bit": 16,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "じょきじょき",
+          "distance": 2.464,
+          "rank": 1
+        },
+        {
+          "word": "ごりごり",
+          "distance": 2.535,
+          "rank": 2
+        },
+        {
+          "word": "ぼりぼり",
+          "distance": 2.625,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "쾅쾅",
+          "distance": 4.525,
+          "rank": 1
+        },
+        {
+          "word": "깔깔깔깔",
+          "distance": 5.666,
+          "rank": 2
+        },
+        {
+          "word": "우당탕우당탕",
+          "distance": 5.699,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "cr-",
+          "-unch",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            1.0,
+            1.0,
+            0.67,
+            0.67
+          ],
+          "image_schema": [
+            1.2,
+            0.8,
+            0.8,
+            0.4
+          ],
+          "phonestheme": [
+            0.7,
+            0.84,
+            0.56,
+            0.56
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2"
+          ],
+          "x14": [
+            "template:IMPULSE_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:IMPULSE_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "slither",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "slither",
+    "meaning_en": "to slide with a sinuous side-to-side motion",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Bright Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈslɪðər",
+    "effort": {
+      "weight": 3,
+      "time": 3,
+      "space": 3,
+      "flow": 1
+    },
+    "acoustic": {
+      "hardness": 7,
+      "moisture": 6,
+      "freq_hz": 642.9,
+      "freq_norm": 4.71,
+      "decay": 1
+    },
+    "extended": {
+      "reynolds": 1745.1,
+      "reynolds_norm": 4.86,
+      "boyle": 2,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units sl-+fricative+-er+V:front_high; Effort from VerbNet[motion|manner], ImageSchema[PATH|SURFACE], PIE[slide]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "manner_of_motion"
+      ],
+      "verbnet_class": "run-51.3.2",
+      "verbnet_predicates": [
+        "motion",
+        "manner"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": "*sleidʰ-",
+      "pie_action": "slide",
+      "pie_status": "candidate_unverified",
+      "image_schema": [
+        "PATH",
+        "SURFACE"
+      ],
+      "phonestheme_onset": "sl-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual",
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "slither",
+            "arpabet": "S L IH1 DH ER0",
+            "stress": "10",
+            "onset": [
+              "S",
+              "L"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "DH"
+            ],
+            "coda_class": "fricative",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ちやほや",
+          "distance": 2.728,
+          "rank": 1
+        },
+        {
+          "word": "りゆーん",
+          "distance": 2.8,
+          "rank": 2
+        },
+        {
+          "word": "ぽやぽや",
+          "distance": 2.808,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "우적우적거리다",
+          "distance": 3.38,
+          "rank": 1
+        },
+        {
+          "word": "서걱거리다",
+          "distance": 4.174,
+          "rank": 2
+        },
+        {
+          "word": "서걱서걱거리다",
+          "distance": 4.262,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "sl-",
+          "fricative",
+          "-er",
+          "V:front_high"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5
+          ],
+          "image_schema": [
+            -0.4,
+            -0.4,
+            0.4,
+            -0.8
+          ],
+          "pie": [
+            -0.5,
+            -0.5,
+            -0.5,
+            -1.0
+          ],
+          "phonestheme": [
+            -0.7,
+            -0.23,
+            -0.82,
+            -0.82
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-er"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "flicker",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "flicker",
+    "meaning_en": "to shine or move unsteadily and rapidly",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Color & Light",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Bright Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈflɪkər",
+    "effort": {
+      "weight": 1,
+      "time": 5,
+      "space": 2,
+      "flow": 2
+    },
+    "acoustic": {
+      "hardness": 4,
+      "moisture": 2,
+      "freq_hz": 2430.0,
+      "freq_norm": 8.08,
+      "decay": 5
+    },
+    "extended": {
+      "reynolds": 4929.5,
+      "reynolds_norm": 6.62,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units fl-+-ck+-er+V:front_high; Effort from VerbNet[emit_light], ImageSchema[CYCLE], PIE[imitative/none]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "light_emission",
+        "manner"
+      ],
+      "verbnet_class": "light_emission-43.1",
+      "verbnet_predicates": [
+        "emit_light"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": "fl-",
+      "phonestheme_coda": "-ck",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "flicker",
+            "arpabet": "F L IH1 K ER0",
+            "stress": "10",
+            "onset": [
+              "F",
+              "L"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "K"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ちゃらちゃら",
+          "distance": 3.209,
+          "rank": 1
+        },
+        {
+          "word": "さくさく",
+          "distance": 4.108,
+          "rank": 2
+        },
+        {
+          "word": "ひかひか",
+          "distance": 4.267,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "바삭바삭스러운",
+          "distance": 4.43,
+          "rank": 1
+        },
+        {
+          "word": "와작와작거리다",
+          "distance": 4.86,
+          "rank": 2
+        },
+        {
+          "word": "냠냠냠냠거리다",
+          "distance": 5.082,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "fl-",
+          "-ck",
+          "-er",
+          "V:front_high"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            -2.0,
+            0.0,
+            -1.0,
+            -2.0
+          ],
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "phonestheme": [
+            -0.7,
+            0.6,
+            -0.4,
+            -0.2
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-er"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "glitter",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "glitter",
+    "meaning_en": "to shine with many small sparkling flashes",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Color & Light",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Bright Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈɡlɪtər",
+    "effort": {
+      "weight": 0,
+      "time": 5,
+      "space": 2,
+      "flow": 0
+    },
+    "acoustic": {
+      "hardness": 6,
+      "moisture": 1,
+      "freq_hz": 2777.8,
+      "freq_norm": 8.41,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 3401.8,
+      "reynolds_norm": 5.99,
+      "boyle": 3,
+      "temp_code": "mh",
+      "temp_ord": 5,
+      "color_hex": "#FFD700",
+      "lab": [
+        86.9,
+        -1.9,
+        87.1
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units gl-+stop_voiceless+-er+V:front_high; Effort from VerbNet[emit_light], ImageSchema[CYCLE], PIE[shine]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "light_emission"
+      ],
+      "verbnet_class": "light_emission-43.1",
+      "verbnet_predicates": [
+        "emit_light"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": "*ǵʰel-",
+      "pie_action": "shine",
+      "pie_status": "candidate_unverified",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": "gl-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "glitter",
+            "arpabet": "G L IH1 T ER0",
+            "stress": "10",
+            "onset": [
+              "G",
+              "L"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ちらちら",
+          "distance": 4.265,
+          "rank": 1
+        },
+        {
+          "word": "にこにこ",
+          "distance": 4.328,
+          "rank": 2
+        },
+        {
+          "word": "ちゃらちゃら",
+          "distance": 4.359,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "와작와작거리다",
+          "distance": 5.42,
+          "rank": 1
+        },
+        {
+          "word": "와작와작",
+          "distance": 5.964,
+          "rank": 2
+        },
+        {
+          "word": "바삭바삭거리다",
+          "distance": 6.113,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "gl-",
+          "stop_voiceless",
+          "-er",
+          "V:front_high"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            -2.0,
+            0.0,
+            -1.0,
+            -2.0
+          ],
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "pie": [
+            -1.0,
+            0.0,
+            -0.5,
+            -1.0
+          ],
+          "phonestheme": [
+            -0.82,
+            0.23,
+            -0.35,
+            -0.58
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-er"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "tick-tock",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "tick-tock",
+    "meaning_en": "the regular ticking of a clock",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈtɪkˌtɑk",
+    "effort": {
+      "weight": 4,
+      "time": 5,
+      "space": 4,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 1,
+      "moisture": 1,
+      "freq_hz": 1749.8,
+      "freq_norm": 7.25,
+      "decay": 9
+    },
+    "extended": {
+      "reynolds": 5313.3,
+      "reynolds_norm": 6.75,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 5,
+      "meter": 5,
+      "regularity": 1
+    },
+    "rationale": "EN units stop_voiceless+-ck+V:front_high+V:back_low; Effort from VerbNet[-], ImageSchema[CYCLE], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_mono, stress 1-1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "imitative"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [],
+      "verbnet_status": "not_applicable",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": "-ck",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1-1",
+        "syllables": 2,
+        "foot": "double_mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "tick",
+            "arpabet": "T IH1 K",
+            "stress": "1",
+            "onset": [
+              "T"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "K"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          },
+          {
+            "orth": "tock",
+            "arpabet": "T AA1 K",
+            "stress": "1",
+            "onset": [
+              "T"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "K"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AA",
+        "suffix": null,
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "かち",
+          "distance": 4.131,
+          "rank": 1
+        },
+        {
+          "word": "かっちかち",
+          "distance": 4.304,
+          "rank": 2
+        },
+        {
+          "word": "かっちかっち",
+          "distance": 4.396,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "보송보송거리다",
+          "distance": 4.384,
+          "rank": 1
+        },
+        {
+          "word": "보송보송",
+          "distance": 4.714,
+          "rank": 2
+        },
+        {
+          "word": "단번에 쾅쾅",
+          "distance": 4.993,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "stop_voiceless",
+          "-ck",
+          "V:front_high",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "phonestheme": [
+            0.0,
+            0.84,
+            0.42,
+            0.42
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_mono=3"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=None"
+          ],
+          "x16": [
+            "rule:ABLAUT_REDUP=1 (D2 ablaut principle)"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "grasp",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "grasp",
+    "meaning_en": "to seize and hold firmly",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Texture & Touch",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Bright Tone",
+    "morphology": "Closed Monosyllable (stop/affricate coda)",
+    "stem_origin": "Verb-derived",
+    "ipa": "ɡræsp",
+    "effort": {
+      "weight": 8,
+      "time": 7,
+      "space": 8,
+      "flow": 9
+    },
+    "acoustic": {
+      "hardness": 3,
+      "moisture": 2,
+      "freq_hz": 815.8,
+      "freq_norm": 5.31,
+      "decay": 7
+    },
+    "extended": {
+      "reynolds": 9000.0,
+      "reynolds_norm": 7.64,
+      "boyle": 6,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 2,
+      "contour": 5,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units gr-+-asp+V:ae; Effort from VerbNet[contact|exert_force|has_possession], ImageSchema[CONTAINMENT|FORCE|CONTACT], PIE[seize]; D from EN rhythm IMPULSE_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "IMPULSE_MONO(単音節・閉鎖衝撃)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "MANNER_VERB",
+      "entry_tags": [
+        "contact",
+        "possession"
+      ],
+      "verbnet_class": "hold-15.1",
+      "verbnet_predicates": [
+        "contact",
+        "exert_force",
+        "has_possession"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": "*gʰrebʰ-",
+      "pie_action": "seize",
+      "pie_status": "candidate_unverified",
+      "image_schema": [
+        "CONTAINMENT",
+        "FORCE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": "gr-",
+      "phonestheme_coda": "-asp",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "grasp",
+            "arpabet": "G R AE1 S P",
+            "stress": "1",
+            "onset": [
+              "G",
+              "R"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "S",
+              "P"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "IMPULSE_MONO",
+        "rhythm_bit": 16,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ぎりぎり",
+          "distance": 1.426,
+          "rank": 1
+        },
+        {
+          "word": "ごしごし",
+          "distance": 2.011,
+          "rank": 2
+        },
+        {
+          "word": "びしびし",
+          "distance": 2.108,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "쾅쾅",
+          "distance": 5.053,
+          "rank": 1
+        },
+        {
+          "word": "사뿐사뿐",
+          "distance": 5.723,
+          "rank": 2
+        },
+        {
+          "word": "끈적끈적",
+          "distance": 5.861,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "gr-",
+          "-asp",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            1.0,
+            0.67,
+            1.0,
+            1.33
+          ],
+          "image_schema": [
+            0.8,
+            0.53,
+            0.8,
+            0.8
+          ],
+          "pie": [
+            0.5,
+            0.5,
+            1.0,
+            1.5
+          ],
+          "phonestheme": [
+            0.84,
+            0.56,
+            1.12,
+            1.4
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2"
+          ],
+          "x14": [
+            "template:IMPULSE_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:IMPULSE_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "flip-flop",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "flip-flop",
+    "meaning_en": "a back-and-forth flapping sound or reversal",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈflɪpˌflɑp",
+    "effort": {
+      "weight": 4,
+      "time": 5,
+      "space": 3,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 2,
+      "freq_hz": 1749.8,
+      "freq_norm": 7.25,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 6000.0,
+      "reynolds_norm": 6.95,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 5,
+      "meter": 5,
+      "regularity": 1
+    },
+    "rationale": "EN units fl-+stop_voiceless+V:front_high+V:back_low; Effort from VerbNet[-], ImageSchema[CYCLE|BALANCE], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_mono, stress 1-1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "imitative"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [],
+      "verbnet_status": "not_applicable",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CYCLE",
+        "BALANCE"
+      ],
+      "phonestheme_onset": "fl-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory",
+        "kinesthetic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1-1",
+        "syllables": 2,
+        "foot": "double_mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "flip",
+            "arpabet": "F L IH1 P",
+            "stress": "1",
+            "onset": [
+              "F",
+              "L"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "P"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          },
+          {
+            "orth": "flop",
+            "arpabet": "F L AA1 P",
+            "stress": "1",
+            "onset": [
+              "F",
+              "L"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "P"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AA",
+        "suffix": null,
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ぽきりぽきり",
+          "distance": 2.801,
+          "rank": 1
+        },
+        {
+          "word": "ぱかぱか",
+          "distance": 2.838,
+          "rank": 2
+        },
+        {
+          "word": "ぎっちらぎっちら",
+          "distance": 2.893,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "꼴깍꼴깍거리다",
+          "distance": 3.701,
+          "rank": 1
+        },
+        {
+          "word": "찹찹찹찹스러운",
+          "distance": 3.872,
+          "rank": 2
+        },
+        {
+          "word": "깔깔깔깔거리다",
+          "distance": 3.962,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "fl-",
+          "stop_voiceless",
+          "V:front_high",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "image_schema": [
+            -0.4,
+            -0.4,
+            -1.2,
+            0.0
+          ],
+          "phonestheme": [
+            -0.56,
+            0.56,
+            -0.42,
+            -0.14
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_mono=3"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=None"
+          ],
+          "x16": [
+            "rule:ABLAUT_REDUP=1 (D2 ablaut principle)"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "splash",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "splash",
+    "meaning_en": "to strike liquid so that it scatters noisily",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Bright Tone",
+    "morphology": "Monosyllable (fricative/liquid/open coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "splæʃ",
+    "effort": {
+      "weight": 7,
+      "time": 7,
+      "space": 6,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 8,
+      "moisture": 8,
+      "freq_hz": 1320.0,
+      "freq_norm": 6.53,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 11832.2,
+      "reynolds_norm": 8.11,
+      "boyle": 6,
+      "temp_code": "mc",
+      "temp_ord": 3,
+      "color_hex": "#4682B4",
+      "lab": [
+        52.5,
+        -4.1,
+        -32.2
+      ]
+    },
+    "phrasing": {
+      "accent": 4,
+      "contour": 6,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units spl-+-ash+V:ae; Effort from VerbNet[motion|contact], ImageSchema[FORCE|CONTACT], PIE[imitative/none]; D from EN rhythm SUSTAINED_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR",
+    "morph_type": "SUSTAINED_MONO(単音節・持続)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "PHONESTHEMIC_WORD",
+      "entry_tags": [
+        "sound_emission",
+        "liquid"
+      ],
+      "verbnet_class": "spray-9.7",
+      "verbnet_predicates": [
+        "motion",
+        "contact"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "FORCE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": "spl-",
+      "phonestheme_coda": "-ash",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory",
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "splash",
+            "arpabet": "S P L AE1 SH",
+            "stress": "1",
+            "onset": [
+              "S",
+              "P",
+              "L"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "SH"
+            ],
+            "coda_class": "fricative",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "SUSTAINED_MONO",
+        "rhythm_bit": 64,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 3,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ばしゃばしゃ",
+          "distance": 3.698,
+          "rank": 1
+        },
+        {
+          "word": "ちゃぶちゃぶ",
+          "distance": 3.942,
+          "rank": 2
+        },
+        {
+          "word": "びちゃびちゃ",
+          "distance": 4.137,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "까르르까르르",
+          "distance": 5.165,
+          "rank": 1
+        },
+        {
+          "word": "축축축축",
+          "distance": 5.172,
+          "rank": 2
+        },
+        {
+          "word": "똑똑똑똑",
+          "distance": 5.317,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "spl-",
+          "-ash",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "image_schema": [
+            1.2,
+            0.8,
+            0.8,
+            0.4
+          ],
+          "phonestheme": [
+            0.56,
+            1.12,
+            -0.28,
+            -0.28
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2",
+            "s+C+C onset pre-roll +1",
+            "sustained coda swell +1"
+          ],
+          "x14": [
+            "template:SUSTAINED_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:SUSTAINED_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "wobble",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "wobble",
+    "meaning_en": "to move unsteadily from side to side",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Dark Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈwɑbəl",
+    "effort": {
+      "weight": 4,
+      "time": 4,
+      "space": 1,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 4,
+      "freq_hz": 189.0,
+      "freq_norm": 1.61,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 1959.6,
+      "reynolds_norm": 5.05,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units glide+stop_voiced+-le+V:back_low; Effort from VerbNet[motion|manner], ImageSchema[BALANCE|CYCLE], PIE[weave_to_and_fro]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "manner_of_motion"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "manner"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": "*webʰ-",
+      "pie_action": "weave_to_and_fro",
+      "pie_status": "candidate_unverified",
+      "image_schema": [
+        "BALANCE",
+        "CYCLE"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "kinesthetic",
+        "visual"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "wobble",
+            "arpabet": "W AA1 B AH0 L",
+            "stress": "10",
+            "onset": [
+              "W"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "B"
+            ],
+            "coda_class": "stop",
+            "suffix": "-le"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-le",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "うろうろ",
+          "distance": 2.76,
+          "rank": 1
+        },
+        {
+          "word": "ごぽごぽ",
+          "distance": 2.797,
+          "rank": 2
+        },
+        {
+          "word": "もこもこ",
+          "distance": 2.843,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "서걱서걱스러운",
+          "distance": 3.253,
+          "rank": 1
+        },
+        {
+          "word": "서걱스러운",
+          "distance": 3.756,
+          "rank": 2
+        },
+        {
+          "word": "단번에 욱신욱신",
+          "distance": 3.819,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "glide",
+          "stop_voiced",
+          "-le",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5
+          ],
+          "image_schema": [
+            -0.4,
+            -0.4,
+            -1.2,
+            0.0
+          ],
+          "pie": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "phonestheme": [
+            0.14,
+            -0.28,
+            -0.42,
+            0.14
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-le"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "thud",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "thud",
+    "meaning_en": "a dull heavy sound of impact",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Closed Monosyllable (stop/affricate coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "θʌd",
+    "effort": {
+      "weight": 7,
+      "time": 7,
+      "space": 6,
+      "flow": 5
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 4,
+      "freq_hz": 115.0,
+      "freq_norm": 0.35,
+      "decay": 8
+    },
+    "extended": {
+      "reynolds": 3162.3,
+      "reynolds_norm": 5.87,
+      "boyle": 6,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 2,
+      "contour": 5,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units th-+-ud+V:back_low; Effort from VerbNet[emit_sound|contact], ImageSchema[FORCE|CONTACT], PIE[imitative/none]; D from EN rhythm IMPULSE_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "IMPULSE_MONO(単音節・閉鎖衝撃)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ONOMATOPOEIA",
+      "entry_tags": [
+        "sound_emission",
+        "impact"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound",
+        "contact"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "FORCE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": "th-",
+      "phonestheme_coda": "-ud",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "thud",
+            "arpabet": "TH AH1 D",
+            "stress": "1",
+            "onset": [
+              "TH"
+            ],
+            "nucleus": "AH",
+            "vowel_length": "short",
+            "coda": [
+              "D"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "IMPULSE_MONO",
+        "rhythm_bit": 16,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "がったがた",
+          "distance": 1.801,
+          "rank": 1
+        },
+        {
+          "word": "ごくっごくっ",
+          "distance": 2.477,
+          "rank": 2
+        },
+        {
+          "word": "がたごと",
+          "distance": 2.663,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "무리무리",
+          "distance": 6.599,
+          "rank": 1
+        },
+        {
+          "word": "욱신",
+          "distance": 6.674,
+          "rank": 2
+        },
+        {
+          "word": "시나브로",
+          "distance": 6.748,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "th-",
+          "-ud",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.5,
+            1.0,
+            0.5,
+            0.0
+          ],
+          "image_schema": [
+            1.2,
+            0.8,
+            0.8,
+            0.4
+          ],
+          "phonestheme": [
+            1.26,
+            0.84,
+            0.56,
+            0.56
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2"
+          ],
+          "x14": [
+            "template:IMPULSE_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:IMPULSE_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "ping-pong",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "ping-pong",
+    "meaning_en": "a light ball struck back and forth",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈpɪŋˌpɑŋ",
+    "effort": {
+      "weight": 4,
+      "time": 5,
+      "space": 5,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 4,
+      "moisture": 3,
+      "freq_hz": 611.7,
+      "freq_norm": 4.58,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 2190.9,
+      "reynolds_norm": 5.24,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 5,
+      "meter": 5,
+      "regularity": 1
+    },
+    "rationale": "EN units stop_voiceless+nasal+V:front_high+V:back_low; Effort from VerbNet[-], ImageSchema[CYCLE|PATH], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_mono, stress 1-1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "imitative"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [],
+      "verbnet_status": "not_applicable",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CYCLE",
+        "PATH"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1-1",
+        "syllables": 2,
+        "foot": "double_mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "ping",
+            "arpabet": "P IH1 NG",
+            "stress": "1",
+            "onset": [
+              "P"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "NG"
+            ],
+            "coda_class": "nasal",
+            "suffix": null
+          },
+          {
+            "orth": "pong",
+            "arpabet": "P AA1 NG",
+            "stress": "1",
+            "onset": [
+              "P"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "NG"
+            ],
+            "coda_class": "nasal",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AA",
+        "suffix": null,
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "かたこと",
+          "distance": 1.691,
+          "rank": 1
+        },
+        {
+          "word": "ことりことり",
+          "distance": 2.019,
+          "rank": 2
+        },
+        {
+          "word": "かっか",
+          "distance": 2.125,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "꼴깍꼴깍거리다",
+          "distance": 3.788,
+          "rank": 1
+        },
+        {
+          "word": "깔깔깔깔거리다",
+          "distance": 4.043,
+          "rank": 2
+        },
+        {
+          "word": "단번에 똑똑똑똑",
+          "distance": 4.043,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "stop_voiceless",
+          "nasal",
+          "V:front_high",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "image_schema": [
+            -0.4,
+            0.0,
+            0.4,
+            -0.8
+          ],
+          "phonestheme": [
+            0.17,
+            0.17,
+            0.17,
+            0.17
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_mono=3"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=None"
+          ],
+          "x16": [
+            "rule:ABLAUT_REDUP=1 (D2 ablaut principle)"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "mish-mash",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "mish-mash",
+    "meaning_en": "a confused mixture",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Color & Light",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈmɪʃˌmæʃ",
+    "effort": {
+      "weight": 5,
+      "time": 5,
+      "space": 5,
+      "flow": 6
+    },
+    "acoustic": {
+      "hardness": 6,
+      "moisture": 5,
+      "freq_hz": 998.1,
+      "freq_norm": 5.82,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 4248.1,
+      "reynolds_norm": 6.37,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 5,
+      "meter": 5,
+      "regularity": 7
+    },
+    "rationale": "EN units nasal+sibilant+V:front_high+-ash+V:ae; Effort from VerbNet[-], ImageSchema[CONTAINMENT], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_mono, stress 1-1).",
+    "flags": "EN_V1_PRIOR; EN_X16_OVERRIDE; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "disorder"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [],
+      "verbnet_status": "not_applicable",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CONTAINMENT"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual",
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1-1",
+        "syllables": 2,
+        "foot": "double_mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "mish",
+            "arpabet": "M IH1 SH",
+            "stress": "1",
+            "onset": [
+              "M"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "SH"
+            ],
+            "coda_class": "fricative",
+            "suffix": null
+          },
+          {
+            "orth": "mash",
+            "arpabet": "M AE1 SH",
+            "stress": "1",
+            "onset": [
+              "M"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "SH"
+            ],
+            "coda_class": "fricative",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AE",
+        "suffix": null,
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": {
+          "value": 7,
+          "reason": "semantic_disorder: confused jumble",
+          "status": "manual"
+        }
+      },
+      "ja_bridge": [
+        {
+          "word": "げーっ",
+          "distance": 1.286,
+          "rank": 1
+        },
+        {
+          "word": "ぎゅーっ",
+          "distance": 1.515,
+          "rank": 2
+        },
+        {
+          "word": "だーっ",
+          "distance": 1.535,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "성큼성큼스럽게",
+          "distance": 3.385,
+          "rank": 1
+        },
+        {
+          "word": "킁킁킁킁스럽게",
+          "distance": 3.385,
+          "rank": 2
+        },
+        {
+          "word": "킥킥킥킥거리다",
+          "distance": 3.385,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "nasal",
+          "sibilant",
+          "V:front_high",
+          "-ash",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "image_schema": [
+            0.0,
+            0.0,
+            0.8,
+            1.6
+          ],
+          "phonestheme": [
+            0.12,
+            0.35,
+            -0.12,
+            -0.35
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_mono=3"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=None"
+          ],
+          "x16": [
+            "override 7: semantic_disorder: confused jumble"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "pitter-patter",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "pitter-patter",
+    "meaning_en": "a rapid series of light tapping sounds",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈpɪtərˌpætər",
+    "effort": {
+      "weight": 5,
+      "time": 6,
+      "space": 5,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 1,
+      "moisture": 1,
+      "freq_hz": 2193.5,
+      "freq_norm": 7.82,
+      "decay": 7
+    },
+    "extended": {
+      "reynolds": 5400.0,
+      "reynolds_norm": 6.78,
+      "boyle": 5,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 4,
+      "contour": 5,
+      "meter": 7,
+      "regularity": 6
+    },
+    "rationale": "EN units stop_voiceless+-er+V:front_high+V:ae; Effort from VerbNet[emit_sound|contact], ImageSchema[CYCLE|CONTACT], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_trochee, stress 10-10).",
+    "flags": "EN_V1_PRIOR; EN_X16_OVERRIDE; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "sound_emission",
+        "frequentative"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound",
+        "contact"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CYCLE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10-10",
+        "syllables": 4,
+        "foot": "double_trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "pitter",
+            "arpabet": "P IH1 T ER0",
+            "stress": "10",
+            "onset": [
+              "P"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          },
+          {
+            "orth": "patter",
+            "arpabet": "P AE1 T ER0",
+            "stress": "10",
+            "onset": [
+              "P"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AE",
+        "suffix": "-er",
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": {
+          "value": 6,
+          "reason": "semantic_irregular_iteration: scattered light taps",
+          "status": "manual"
+        }
+      },
+      "ja_bridge": [
+        {
+          "word": "かちゃかちゃ",
+          "distance": 3.371,
+          "rank": 1
+        },
+        {
+          "word": "かっちかっち",
+          "distance": 3.546,
+          "rank": 2
+        },
+        {
+          "word": "がちゃがちゃ",
+          "distance": 3.63,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "쾅쾅",
+          "distance": 5.006,
+          "rank": 1
+        },
+        {
+          "word": "보송보송",
+          "distance": 5.227,
+          "rank": 2
+        },
+        {
+          "word": "단번에 쾅쾅",
+          "distance": 5.298,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "stop_voiceless",
+          "-er",
+          "V:front_high",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.5,
+            1.0,
+            0.5,
+            0.0
+          ],
+          "image_schema": [
+            0.0,
+            0.4,
+            0.0,
+            -0.4
+          ],
+          "phonestheme": [
+            -0.42,
+            0.28,
+            -0.14,
+            -0.14
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_trochee=4"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=-er"
+          ],
+          "x16": [
+            "override 6: semantic_irregular_iteration: scattered light taps"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "helter-skelter",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "helter-skelter",
+    "meaning_en": "in disorderly haste",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Bright Tone",
+    "morphology": "Rhyme Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˌhɛltərˈskɛltər",
+    "effort": {
+      "weight": 4,
+      "time": 4,
+      "space": 4,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 4,
+      "moisture": 3,
+      "freq_hz": 2217.7,
+      "freq_norm": 7.84,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 7386.0,
+      "reynolds_norm": 7.31,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 6,
+      "contour": 5,
+      "meter": 7,
+      "regularity": 8
+    },
+    "rationale": "EN units fricative+stop_voiceless+-er+V:front_mid+sibilant; Effort from VerbNet[-], ImageSchema[PATH|BALANCE], PIE[imitative/none]; D from EN rhythm RHYME_REDUP (foot double_trochee, stress 20-10).",
+    "flags": "EN_V1_PRIOR; EN_X16_OVERRIDE; 色はモデル導出の暫定値",
+    "morph_type": "RHYME_REDUP(押韻反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "RHYME_REDUP",
+      "entry_tags": [
+        "disorder",
+        "manner"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [],
+      "verbnet_status": "not_applicable",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "PATH",
+        "BALANCE"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "kinesthetic",
+        "visual"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "20-10",
+        "syllables": 4,
+        "foot": "double_trochee",
+        "primary_stress_part": 1,
+        "parts": [
+          {
+            "orth": "helter",
+            "arpabet": "HH EH2 L T ER0",
+            "stress": "20",
+            "onset": [
+              "HH"
+            ],
+            "nucleus": "EH",
+            "vowel_length": "short",
+            "coda": [
+              "L",
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          },
+          {
+            "orth": "skelter",
+            "arpabet": "S K EH1 L T ER0",
+            "stress": "10",
+            "onset": [
+              "S",
+              "K"
+            ],
+            "nucleus": "EH",
+            "vowel_length": "short",
+            "coda": [
+              "L",
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "RHYME_REDUP",
+        "rhythm_bit": 2,
+        "redup_type": "rhyme",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": {
+          "value": 8,
+          "reason": "semantic_disorder: disorderly haste",
+          "status": "manual"
+        }
+      },
+      "ja_bridge": [
+        {
+          "word": "ちーちー",
+          "distance": 2.626,
+          "rank": 1
+        },
+        {
+          "word": "ちーん",
+          "distance": 2.719,
+          "rank": 2
+        },
+        {
+          "word": "ぱーん",
+          "distance": 2.844,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "꼴깍꼴깍거리다",
+          "distance": 4.789,
+          "rank": 1
+        },
+        {
+          "word": "찹찹찹찹스러운",
+          "distance": 4.895,
+          "rank": 2
+        },
+        {
+          "word": "깔깔깔깔거리다",
+          "distance": 4.993,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "fricative",
+          "stop_voiceless",
+          "-er",
+          "V:front_mid",
+          "sibilant"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "image_schema": [
+            0.0,
+            -0.4,
+            0.0,
+            0.0
+          ],
+          "phonestheme": [
+            -0.47,
+            0.23,
+            -0.35,
+            -0.35
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_trochee=4",
+            "primary stress on later part +2"
+          ],
+          "x14": [
+            "template:RHYME_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=-er"
+          ],
+          "x16": [
+            "override 8: semantic_disorder: disorderly haste"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "zigzag",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "zigzag",
+    "meaning_en": "a line or course with abrupt alternate turns",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Neutral",
+    "morphology": "Ablaut Reduplication",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈzɪɡˌzæɡ",
+    "effort": {
+      "weight": 5,
+      "time": 5,
+      "space": 5,
+      "flow": 3
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 4,
+      "freq_hz": 1156.1,
+      "freq_norm": 6.2,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 7483.3,
+      "reynolds_norm": 7.33,
+      "boyle": 5,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 5,
+      "meter": 5,
+      "regularity": 1
+    },
+    "rationale": "EN units sibilant+stop_voiced+V:front_high+V:ae; Effort from VerbNet[motion|manner], ImageSchema[PATH], PIE[imitative/none]; D from EN rhythm ABLAUT_REDUP (foot double_mono, stress 1-2).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "ABLAUT_REDUP(母音交代反復)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ABLAUT_REDUP",
+      "entry_tags": [
+        "manner_of_motion"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "manner"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "PATH"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual",
+        "kinesthetic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1-2",
+        "syllables": 2,
+        "foot": "double_mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "zig",
+            "arpabet": "Z IH1 G",
+            "stress": "1",
+            "onset": [
+              "Z"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "G"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          },
+          {
+            "orth": "zag",
+            "arpabet": "Z AE2 G",
+            "stress": "2",
+            "onset": [
+              "Z"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "G"
+            ],
+            "coda_class": "stop",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "ABLAUT_REDUP",
+        "rhythm_bit": 1,
+        "redup_type": "ablaut",
+        "ablaut_pattern": "IH>AE",
+        "suffix": null,
+        "iteration_count": 2,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ばきばき",
+          "distance": 1.71,
+          "rank": 1
+        },
+        {
+          "word": "きっしり",
+          "distance": 2.078,
+          "rank": 2
+        },
+        {
+          "word": "ぎっちら",
+          "distance": 2.135,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "꼴깍꼴깍거리다",
+          "distance": 3.065,
+          "rank": 1
+        },
+        {
+          "word": "꼴깍꼴깍",
+          "distance": 3.52,
+          "rank": 2
+        },
+        {
+          "word": "깔깔깔깔거리다",
+          "distance": 3.659,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "sibilant",
+          "stop_voiced",
+          "V:front_high",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5
+          ],
+          "image_schema": [
+            0.0,
+            0.0,
+            1.6,
+            -0.8
+          ],
+          "phonestheme": [
+            0.0,
+            0.17,
+            0.0,
+            0.0
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:double_mono=3"
+          ],
+          "x14": [
+            "template:ABLAUT_REDUP"
+          ],
+          "x15": [
+            "iteration_count=2, suffix=None"
+          ],
+          "x16": [
+            "rule:ABLAUT_REDUP=1 (D2 ablaut principle)"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "bang",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "bang",
+    "meaning_en": "a sudden loud explosive sound",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Bright Tone",
+    "morphology": "Monosyllable (nasal coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "bæŋ",
+    "effort": {
+      "weight": 8,
+      "time": 7,
+      "space": 6,
+      "flow": 6
+    },
+    "acoustic": {
+      "hardness": 2,
+      "moisture": 2,
+      "freq_hz": 686.4,
+      "freq_norm": 4.88,
+      "decay": 5
+    },
+    "extended": {
+      "reynolds": 4641.6,
+      "reynolds_norm": 6.52,
+      "boyle": 7,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 2,
+      "contour": 7,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units stop_voiced+-ang+V:ae; Effort from VerbNet[emit_sound|contact|exert_force], ImageSchema[FORCE|CONTACT], PIE[imitative/none]; D from EN rhythm RESONANT_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "RESONANT_MONO(単音節・鼻音共鳴)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ONOMATOPOEIA",
+      "entry_tags": [
+        "sound_emission",
+        "impact"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound",
+        "contact",
+        "exert_force"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "FORCE",
+        "CONTACT"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": "-ang",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "bang",
+            "arpabet": "B AE1 NG",
+            "stress": "1",
+            "onset": [
+              "B"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "NG"
+            ],
+            "coda_class": "nasal",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "RESONANT_MONO",
+        "rhythm_bit": 32,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "がちんがちん",
+          "distance": 2.757,
+          "rank": 1
+        },
+        {
+          "word": "ごしごし",
+          "distance": 3.046,
+          "rank": 2
+        },
+        {
+          "word": "かんかん",
+          "distance": 3.048,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "쿵쿵",
+          "distance": 4.367,
+          "rank": 1
+        },
+        {
+          "word": "킁킁킁킁",
+          "distance": 4.367,
+          "rank": 2
+        },
+        {
+          "word": "성큼성큼",
+          "distance": 4.547,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "stop_voiced",
+          "-ang",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            1.0,
+            1.0,
+            0.67,
+            0.67
+          ],
+          "image_schema": [
+            1.2,
+            0.8,
+            0.8,
+            0.4
+          ],
+          "phonestheme": [
+            1.05,
+            0.88,
+            0.52,
+            0.17
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2"
+          ],
+          "x14": [
+            "template:RESONANT_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:RESONANT_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "boom",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "boom",
+    "meaning_en": "a deep resonant sound",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Dark Tone",
+    "morphology": "Monosyllable (nasal coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "bum",
+    "effort": {
+      "weight": 7,
+      "time": 6,
+      "space": 5,
+      "flow": 5
+    },
+    "acoustic": {
+      "hardness": 4,
+      "moisture": 4,
+      "freq_hz": 114.0,
+      "freq_norm": 0.33,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 2924.0,
+      "reynolds_norm": 5.73,
+      "boyle": 7,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 2,
+      "contour": 7,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units stop_voiced+-oom+V:back_low; Effort from VerbNet[emit_sound], ImageSchema[FORCE], PIE[imitative/none]; D from EN rhythm RESONANT_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "RESONANT_MONO(単音節・鼻音共鳴)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ONOMATOPOEIA",
+      "entry_tags": [
+        "sound_emission"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "FORCE"
+      ],
+      "phonestheme_onset": null,
+      "phonestheme_coda": "-oom",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "boom",
+            "arpabet": "B UW1 M",
+            "stress": "1",
+            "onset": [
+              "B"
+            ],
+            "nucleus": "UW",
+            "vowel_length": "long",
+            "coda": [
+              "M"
+            ],
+            "coda_class": "nasal",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "RESONANT_MONO",
+        "rhythm_bit": 32,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "がたごと",
+          "distance": 2.152,
+          "rank": 1
+        },
+        {
+          "word": "がじがじ",
+          "distance": 2.225,
+          "rank": 2
+        },
+        {
+          "word": "ぐおんぐおん",
+          "distance": 2.383,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "욱신욱신",
+          "distance": 4.521,
+          "rank": 1
+        },
+        {
+          "word": "무리무리",
+          "distance": 4.561,
+          "rank": 2
+        },
+        {
+          "word": "두근두근",
+          "distance": 4.63,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "stop_voiced",
+          "-oom",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "image_schema": [
+            1.6,
+            0.8,
+            0.8,
+            0.8
+          ],
+          "phonestheme": [
+            1.22,
+            0.17,
+            0.17,
+            -0.17
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2"
+          ],
+          "x14": [
+            "template:RESONANT_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:RESONANT_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "whoosh",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "whoosh",
+    "meaning_en": "a soft rushing sound of fast movement through air",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Dark Tone",
+    "morphology": "Monosyllable (fricative/liquid/open coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "wuʃ",
+    "effort": {
+      "weight": 4,
+      "time": 6,
+      "space": 6,
+      "flow": 2
+    },
+    "acoustic": {
+      "hardness": 7,
+      "moisture": 3,
+      "freq_hz": 1050.0,
+      "freq_norm": 5.95,
+      "decay": 3
+    },
+    "extended": {
+      "reynolds": 15491.9,
+      "reynolds_norm": 8.57,
+      "boyle": 3,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units wh-+-oosh+V:back_low; Effort from VerbNet[motion|emit_sound], ImageSchema[PATH], PIE[imitative/none]; D from EN rhythm SUSTAINED_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "SUSTAINED_MONO(単音節・持続)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "ONOMATOPOEIA",
+      "entry_tags": [
+        "sound_emission",
+        "motion"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "emit_sound"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "PATH"
+      ],
+      "phonestheme_onset": "wh-",
+      "phonestheme_coda": "-oosh",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory",
+        "kinesthetic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "whoosh",
+            "arpabet": "W UW1 SH",
+            "stress": "1",
+            "onset": [
+              "W"
+            ],
+            "nucleus": "UW",
+            "vowel_length": "long",
+            "coda": [
+              "SH"
+            ],
+            "coda_class": "fricative",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "SUSTAINED_MONO",
+        "rhythm_bit": 64,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "けばけば",
+          "distance": 2.466,
+          "rank": 1
+        },
+        {
+          "word": "ぎらぎら",
+          "distance": 2.553,
+          "rank": 2
+        },
+        {
+          "word": "しゃらしゃら",
+          "distance": 2.554,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "서걱서걱",
+          "distance": 4.93,
+          "rank": 1
+        },
+        {
+          "word": "부스럭부스럭",
+          "distance": 5.469,
+          "rank": 2
+        },
+        {
+          "word": "쩝쩝쩝쩝",
+          "distance": 5.477,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "wh-",
+          "-oosh",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.5,
+            0.0,
+            -0.5
+          ],
+          "image_schema": [
+            0.0,
+            0.0,
+            1.6,
+            -0.8
+          ],
+          "phonestheme": [
+            -0.42,
+            0.56,
+            0.28,
+            -1.12
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2",
+            "sustained coda swell +1"
+          ],
+          "x14": [
+            "template:SUSTAINED_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:SUSTAINED_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "sparkle",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "sparkle",
+    "meaning_en": "to shine with bright flashes of light",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Color & Light",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Noun-derived",
+    "ipa": "ˈspɑrkəl",
+    "effort": {
+      "weight": 1,
+      "time": 5,
+      "space": 3,
+      "flow": 2
+    },
+    "acoustic": {
+      "hardness": 3,
+      "moisture": 2,
+      "freq_hz": 1216.5,
+      "freq_norm": 6.32,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 5814.8,
+      "reynolds_norm": 6.9,
+      "boyle": 5,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units sp-+stop_voiceless+-le+V:back_low; Effort from VerbNet[emit_light], ImageSchema[CYCLE], PIE[imitative/none]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "light_emission"
+      ],
+      "verbnet_class": "light_emission-43.1",
+      "verbnet_predicates": [
+        "emit_light"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "lookup_pending",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": "sp-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "sparkle",
+            "arpabet": "S P AA1 R K AH0 L",
+            "stress": "10",
+            "onset": [
+              "S",
+              "P"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "R",
+              "K"
+            ],
+            "coda_class": "stop",
+            "suffix": "-le"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-le",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "さくさく",
+          "distance": 3.257,
+          "rank": 1
+        },
+        {
+          "word": "ちゃらちゃら",
+          "distance": 3.975,
+          "rank": 2
+        },
+        {
+          "word": "きこきこ",
+          "distance": 4.143,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "바삭바삭스러운",
+          "distance": 3.771,
+          "rank": 1
+        },
+        {
+          "word": "냠냠냠냠거리다",
+          "distance": 3.797,
+          "rank": 2
+        },
+        {
+          "word": "냠냠냠냠스러운",
+          "distance": 4.292,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "sp-",
+          "stop_voiceless",
+          "-le",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            -2.0,
+            0.0,
+            -1.0,
+            -2.0
+          ],
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "phonestheme": [
+            -0.35,
+            0.47,
+            0.12,
+            0.12
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-le"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "crumple",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "crumple",
+    "meaning_en": "to crush into creases or wrinkles",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Texture & Touch",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈkrʌmpəl",
+    "effort": {
+      "weight": 7,
+      "time": 6,
+      "space": 6,
+      "flow": 7
+    },
+    "acoustic": {
+      "hardness": 3,
+      "moisture": 3,
+      "freq_hz": 333.4,
+      "freq_norm": 3.05,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 4800.0,
+      "reynolds_norm": 6.58,
+      "boyle": 7,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units cr-+-ump+-le+V:back_low; Effort from VerbNet[exert_force|contact], ImageSchema[FORCE|CONTAINMENT], PIE[imitative/none]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "deformation"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "exert_force",
+        "contact"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "lookup_pending",
+      "image_schema": [
+        "FORCE",
+        "CONTAINMENT"
+      ],
+      "phonestheme_onset": "cr-",
+      "phonestheme_coda": "-ump",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "crumple",
+            "arpabet": "K R AH1 M P AH0 L",
+            "stress": "10",
+            "onset": [
+              "K",
+              "R"
+            ],
+            "nucleus": "AH",
+            "vowel_length": "short",
+            "coda": [
+              "M",
+              "P"
+            ],
+            "coda_class": "stop",
+            "suffix": "-le"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-le",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ぎぎ",
+          "distance": 1.843,
+          "rank": 1
+        },
+        {
+          "word": "ぐりぐり",
+          "distance": 1.979,
+          "rank": 2
+        },
+        {
+          "word": "がたり",
+          "distance": 2.074,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "킁킁킁킁",
+          "distance": 5.011,
+          "rank": 1
+        },
+        {
+          "word": "슬금슬금",
+          "distance": 5.093,
+          "rank": 2
+        },
+        {
+          "word": "싱글싱글",
+          "distance": 5.093,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "cr-",
+          "-ump",
+          "-le",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            1.5,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "image_schema": [
+            0.8,
+            0.4,
+            0.8,
+            1.2
+          ],
+          "phonestheme": [
+            0.5,
+            0.4,
+            0.0,
+            0.4
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-le"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "wriggle",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "wriggle",
+    "meaning_en": "to twist and turn with quick writhing movements",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Voiced (Heavy)",
+    "tone": "Bright Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈrɪɡəl",
+    "effort": {
+      "weight": 4,
+      "time": 4,
+      "space": 1,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 4,
+      "freq_hz": 441.6,
+      "freq_norm": 3.76,
+      "decay": 3
+    },
+    "extended": {
+      "reynolds": 3200.0,
+      "reynolds_norm": 5.89,
+      "boyle": 5,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units wr-+stop_voiced+-le+V:front_high; Effort from VerbNet[motion|manner], ImageSchema[CYCLE], PIE[turn_bend]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "manner_of_motion"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "manner"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": "*wer-",
+      "pie_action": "turn_bend",
+      "pie_status": "candidate_unverified",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": "wr-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "kinesthetic",
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "wriggle",
+            "arpabet": "R IH1 G AH0 L",
+            "stress": "10",
+            "onset": [
+              "R"
+            ],
+            "nucleus": "IH",
+            "vowel_length": "short",
+            "coda": [
+              "G"
+            ],
+            "coda_class": "stop",
+            "suffix": "-le"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-le",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 1,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "にゃごにゃご",
+          "distance": 2.463,
+          "rank": 1
+        },
+        {
+          "word": "ぼかぼか",
+          "distance": 2.553,
+          "rank": 2
+        },
+        {
+          "word": "もさもさ",
+          "distance": 2.61,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "서걱서걱스러운",
+          "distance": 2.313,
+          "rank": 1
+        },
+        {
+          "word": "단번에 욱신욱신",
+          "distance": 3.058,
+          "rank": 2
+        },
+        {
+          "word": "서걱서걱거리다",
+          "distance": 3.058,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "wr-",
+          "stop_voiced",
+          "-le",
+          "V:front_high"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5
+          ],
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "pie": [
+            0.0,
+            0.0,
+            -1.0,
+            0.5
+          ],
+          "phonestheme": [
+            0.12,
+            -0.35,
+            -0.58,
+            0.58
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-le"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "clatter",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "clatter",
+    "meaning_en": "a continuous rattling sound of hard objects striking",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Bright Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "ˈklætər",
+    "effort": {
+      "weight": 5,
+      "time": 7,
+      "space": 5,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 1,
+      "moisture": 1,
+      "freq_hz": 1830.5,
+      "freq_norm": 7.36,
+      "decay": 6
+    },
+    "extended": {
+      "reynolds": 5984.5,
+      "reynolds_norm": 6.95,
+      "boyle": 5,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units cl-+stop_voiceless+-er+V:ae; Effort from VerbNet[emit_sound|contact], ImageSchema[CONTACT|CYCLE], PIE[imitative/none]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "sound_emission"
+      ],
+      "verbnet_class": "sound_emission-43.2",
+      "verbnet_predicates": [
+        "emit_sound",
+        "contact"
+      ],
+      "verbnet_status": "candidate_unverified",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CONTACT",
+        "CYCLE"
+      ],
+      "phonestheme_onset": "cl-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "clatter",
+            "arpabet": "K L AE1 T ER0",
+            "stress": "10",
+            "onset": [
+              "K",
+              "L"
+            ],
+            "nucleus": "AE",
+            "vowel_length": "short",
+            "coda": [
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "かちゃかちゃ",
+          "distance": 3.089,
+          "rank": 1
+        },
+        {
+          "word": "がちゃがちゃ",
+          "distance": 3.168,
+          "rank": 2
+        },
+        {
+          "word": "かっちかっち",
+          "distance": 3.374,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "쾅쾅",
+          "distance": 5.165,
+          "rank": 1
+        },
+        {
+          "word": "보송보송",
+          "distance": 5.322,
+          "rank": 2
+        },
+        {
+          "word": "우당탕우당탕",
+          "distance": 5.821,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "cl-",
+          "stop_voiceless",
+          "-er",
+          "V:ae"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.5,
+            1.0,
+            0.5,
+            0.0
+          ],
+          "image_schema": [
+            0.0,
+            0.4,
+            0.0,
+            -0.4
+          ],
+          "phonestheme": [
+            0.0,
+            0.7,
+            0.12,
+            0.12
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-er"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "slosh",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "slosh",
+    "meaning_en": "liquid moving noisily in a container",
+    "category": "Phenomime (Sound)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Monosyllable (fricative/liquid/open coda)",
+    "stem_origin": "Mimetic Pure Root",
+    "ipa": "slɑʃ",
+    "effort": {
+      "weight": 4,
+      "time": 5,
+      "space": 4,
+      "flow": 4
+    },
+    "acoustic": {
+      "hardness": 8,
+      "moisture": 9,
+      "freq_hz": 271.1,
+      "freq_norm": 2.52,
+      "decay": 3
+    },
+    "extended": {
+      "reynolds": 2846.0,
+      "reynolds_norm": 5.69,
+      "boyle": 3,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 0,
+      "regularity": 0
+    },
+    "rationale": "EN units sl-+-osh+V:back_low; Effort from VerbNet[motion|contact], ImageSchema[CONTAINMENT|CYCLE], PIE[imitative/none]; D from EN rhythm SUSTAINED_MONO (foot mono, stress 1).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "SUSTAINED_MONO(単音節・持続)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "PHONESTHEMIC_WORD",
+      "entry_tags": [
+        "liquid",
+        "sound_emission"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "contact"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "imitative_no_pie",
+      "image_schema": [
+        "CONTAINMENT",
+        "CYCLE"
+      ],
+      "phonestheme_onset": "sl-",
+      "phonestheme_coda": "-osh",
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "auditory",
+        "haptic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "1",
+        "syllables": 1,
+        "foot": "mono",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "slosh",
+            "arpabet": "S L AA1 SH",
+            "stress": "1",
+            "onset": [
+              "S",
+              "L"
+            ],
+            "nucleus": "AA",
+            "vowel_length": "long",
+            "coda": [
+              "SH"
+            ],
+            "coda_class": "fricative",
+            "suffix": null
+          }
+        ],
+        "rhythm_template": "SUSTAINED_MONO",
+        "rhythm_bit": 64,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": null,
+        "iteration_count": 1,
+        "iterative": false,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "れろれろ",
+          "distance": 2.23,
+          "rank": 1
+        },
+        {
+          "word": "あぶあぶ",
+          "distance": 2.428,
+          "rank": 2
+        },
+        {
+          "word": "げろげろ",
+          "distance": 2.469,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "서걱서걱거리다",
+          "distance": 4.249,
+          "rank": 1
+        },
+        {
+          "word": "서걱서걱",
+          "distance": 4.588,
+          "rank": 2
+        },
+        {
+          "word": "스르륵스르륵거리다",
+          "distance": 4.696,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "sl-",
+          "-osh",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "image_schema": [
+            -0.4,
+            0.0,
+            0.0,
+            0.4
+          ],
+          "phonestheme": [
+            -0.14,
+            -0.28,
+            -0.84,
+            -0.84
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:mono=2",
+            "sustained coda swell +1"
+          ],
+          "x14": [
+            "template:SUSTAINED_MONO"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=None"
+          ],
+          "x16": [
+            "rule:SUSTAINED_MONO=0"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  },
+  {
+    "word": "flutter",
+    "language": "EN",
+    "lang_code": "en",
+    "pronunciation_romaji": "flutter",
+    "meaning_en": "to flap quickly and lightly",
+    "category": "Psychomime (State/Manner)",
+    "domain": "Dynamics & Motion",
+    "polarity": "Neutral",
+    "intensity": "Unvoiced (Light)",
+    "tone": "Dark Tone",
+    "morphology": "Frequentative Suffix (-er/-le)",
+    "stem_origin": "Mimetic Pure Root, Verb-derived",
+    "ipa": "ˈflʌtər",
+    "effort": {
+      "weight": 3,
+      "time": 5,
+      "space": 2,
+      "flow": 3
+    },
+    "acoustic": {
+      "hardness": 5,
+      "moisture": 2,
+      "freq_hz": 1260.0,
+      "freq_norm": 6.41,
+      "decay": 4
+    },
+    "extended": {
+      "reynolds": 5400.0,
+      "reynolds_norm": 6.78,
+      "boyle": 4,
+      "temp_code": "0",
+      "temp_ord": 4,
+      "color_hex": "#808080",
+      "lab": [
+        53.6,
+        -0.0,
+        0.0
+      ]
+    },
+    "phrasing": {
+      "accent": 3,
+      "contour": 6,
+      "meter": 6,
+      "regularity": 3
+    },
+    "rationale": "EN units fl-+stop_voiceless+-er+V:back_low; Effort from VerbNet[motion|manner], ImageSchema[CYCLE], PIE[imitative/none]; D from EN rhythm FREQUENTATIVE (foot trochee, stress 10).",
+    "flags": "EN_V1_PRIOR; 色はモデル導出の暫定値",
+    "morph_type": "FREQUENTATIVE(反復接尾辞-er/-le)",
+    "en": {
+      "schema_version": "en-1.0",
+      "entry_type": "FREQUENTATIVE",
+      "entry_tags": [
+        "manner_of_motion"
+      ],
+      "verbnet_class": null,
+      "verbnet_predicates": [
+        "motion",
+        "manner"
+      ],
+      "verbnet_status": "lookup_pending",
+      "verbnet_classes_found": null,
+      "pie_root": null,
+      "pie_action": null,
+      "pie_status": "lookup_pending",
+      "image_schema": [
+        "CYCLE"
+      ],
+      "phonestheme_onset": "fl-",
+      "phonestheme_coda": null,
+      "iconicity_score": null,
+      "iconicity": {
+        "score": null,
+        "n": null,
+        "source": "winter2024_iconicity",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "sensory_modality": [
+        "visual",
+        "kinesthetic"
+      ],
+      "sensory_norms": {
+        "auditory": null,
+        "gustatory": null,
+        "haptic": null,
+        "interoceptive": null,
+        "olfactory": null,
+        "visual": null,
+        "source": "norare_lancaster_sensorimotor",
+        "license": null,
+        "license_status": "license_unverified"
+      },
+      "rhythm": {
+        "stress_pattern": "10",
+        "syllables": 2,
+        "foot": "trochee",
+        "primary_stress_part": 0,
+        "parts": [
+          {
+            "orth": "flutter",
+            "arpabet": "F L AH1 T ER0",
+            "stress": "10",
+            "onset": [
+              "F",
+              "L"
+            ],
+            "nucleus": "AH",
+            "vowel_length": "short",
+            "coda": [
+              "T"
+            ],
+            "coda_class": "stop",
+            "suffix": "-er"
+          }
+        ],
+        "rhythm_template": "FREQUENTATIVE",
+        "rhythm_bit": 8,
+        "redup_type": "none",
+        "ablaut_pattern": null,
+        "suffix": "-er",
+        "iteration_count": 1,
+        "iterative": true,
+        "max_onset_cluster": 2,
+        "regularity_override": null
+      },
+      "ja_bridge": [
+        {
+          "word": "ぱかぱか",
+          "distance": 2.65,
+          "rank": 1
+        },
+        {
+          "word": "ぱーぱー",
+          "distance": 2.896,
+          "rank": 2
+        },
+        {
+          "word": "しゃかしゃか",
+          "distance": 2.985,
+          "rank": 3
+        }
+      ],
+      "kr_bridge": [
+        {
+          "word": "바삭바삭스러운",
+          "distance": 4.897,
+          "rank": 1
+        },
+        {
+          "word": "와작와작거리다",
+          "distance": 5.097,
+          "rank": 2
+        },
+        {
+          "word": "꼴깍꼴깍거리다",
+          "distance": 5.285,
+          "rank": 3
+        }
+      ],
+      "derivation": {
+        "units_used": [
+          "fl-",
+          "stop_voiceless",
+          "-er",
+          "V:back_low"
+        ],
+        "effort_base": 4.5,
+        "effort_contrib": {
+          "verbnet": [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5
+          ],
+          "image_schema": [
+            -0.8,
+            0.0,
+            -0.8,
+            -0.8
+          ],
+          "phonestheme": [
+            -0.58,
+            0.47,
+            -0.58,
+            -0.35
+          ]
+        },
+        "source_weights": {
+          "verbnet": 1.0,
+          "image_schema": 0.8,
+          "pie": 0.5,
+          "phonestheme": 0.7
+        },
+        "d_trace": {
+          "x13": [
+            "foot:trochee=3"
+          ],
+          "x14": [
+            "template:FREQUENTATIVE"
+          ],
+          "x15": [
+            "iteration_count=1, suffix=-er"
+          ],
+          "x16": [
+            "rule:FREQUENTATIVE=3"
+          ]
+        },
+        "status": "prior_pending_realaudio"
+      }
+    }
+  }
+]
